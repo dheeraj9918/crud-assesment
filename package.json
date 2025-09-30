@@ -1,0 +1,36 @@
+{
+  "name": "crud-assessment",
+  "version": "1.0.0",
+  "description": "This is the CRUD assessment project using Node.js, Express, and MongoDB.",
+  "keywords": [
+    "nodejs",
+    "javascript",
+    "express",
+    "mongodb",
+    "mongoose",
+    "crud",
+    "api",
+    "jwt",
+    "authentication"
+  ],
+  "license": "ISC",
+  "author": "Dheeraj Rauniyar",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.3.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.3.4",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
